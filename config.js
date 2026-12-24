@@ -11,6 +11,7 @@ window.CITY = {
   live: true,
   liveBase: "https://storage.googleapis.com/temuco-transporte-live/",
   demanda: true,
+  demandaStgo: false,
   repo: "transportepublicoTemuco",
   voz: {"ejeSing": "eje", "ejePlur": "ejes", "EjePlur": "Ejes"},
 };
